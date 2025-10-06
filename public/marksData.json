@@ -1,0 +1,112 @@
+[
+  {
+    "id": 1,
+    "name": "Rahim",
+    "roll": 101,
+    "marks": {
+      "math": 85,
+      "english": 78,
+      "science": 90,
+      "bangla": 88
+    }
+  },
+  {
+    "id": 2,
+    "name": "Karim",
+    "roll": 102,
+    "marks": {
+      "math": 92,
+      "english": 81,
+      "science": 86,
+      "bangla": 80
+    }
+  },
+  {
+    "id": 3,
+    "name": "Salma",
+    "roll": 103,
+    "marks": {
+      "math": 75,
+      "english": 85,
+      "science": 70,
+      "bangla": 95
+    }
+  },
+  {
+    "id": 4,
+    "name": "Rina",
+    "roll": 104,
+    "marks": {
+      "math": 65,
+      "english": 72,
+      "science": 68,
+      "bangla": 77
+    }
+  },
+  {
+    "id": 5,
+    "name": "Hasan",
+    "roll": 105,
+    "marks": {
+      "math": 88,
+      "english": 74,
+      "science": 92,
+      "bangla": 81
+    }
+  },
+  {
+    "id": 6,
+    "name": "Nusrat",
+    "roll": 106,
+    "marks": {
+      "math": 91,
+      "english": 89,
+      "science": 94,
+      "bangla": 87
+    }
+  },
+  {
+    "id": 7,
+    "name": "Sajib",
+    "roll": 107,
+    "marks": {
+      "math": 70,
+      "english": 65,
+      "science": 75,
+      "bangla": 72
+    }
+  },
+  {
+    "id": 8,
+    "name": "Mitu",
+    "roll": 108,
+    "marks": {
+      "math": 82,
+      "english": 90,
+      "science": 85,
+      "bangla": 84
+    }
+  },
+  {
+    "id": 9,
+    "name": "Babul",
+    "roll": 109,
+    "marks": {
+      "math": 60,
+      "english": 55,
+      "science": 58,
+      "bangla": 62
+    }
+  },
+  {
+    "id": 10,
+    "name": "Lamia",
+    "roll": 110,
+    "marks": {
+      "math": 95,
+      "english": 93,
+      "science": 97,
+      "bangla": 92
+    }
+  }
+]
